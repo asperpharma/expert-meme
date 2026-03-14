@@ -47,6 +47,9 @@ const BeautyAssistant = lazy(() =>
 const FloatingConciergeWidget = lazy(() =>
   import("@/components/FloatingConciergeWidget").then((m) => ({ default: m.FloatingConciergeWidget })),
 );
+const DrBotWidget = lazy(() =>
+  import("@/components/DrBotWidget").then((m) => ({ default: m.DrBotWidget })),
+);
 
 
 const queryClient = new QueryClient();
@@ -78,6 +81,7 @@ const App = () => {
               <Suspense fallback={null}>
                 <BeautyAssistant />
                 <FloatingConciergeWidget />
+                <DrBotWidget />
               </Suspense>
               <Routes>
                 <Route path="/" element={<Index />} />

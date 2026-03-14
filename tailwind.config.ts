@@ -48,6 +48,12 @@ export default {
           DEFAULT: "hsl(var(--asper-ink))",
           muted: "hsl(var(--asper-ink-muted))",
         },
+        // --- Quiet Luxury Palette (exact hex tokens per design spec) ---
+        "ql-ivory": "#F8F8FF",
+        "ql-cream": "#F3E5DC",
+        "ql-burgundy": "#800020",
+        "ql-burgundy-dark": "#4A0E19",
+        "ql-gold": "#D4AF37",
         // Legacy compat tokens
         maroon: "hsl(var(--burgundy))",
         "soft-ivory": "#F8F8FF",
