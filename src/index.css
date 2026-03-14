@@ -77,6 +77,18 @@
     /* Sharp edges per DNA — "rounded-none" clinical aesthetic */
     --radius: 0rem;
 
+    /* ─── Quiet Luxury Palette (exact spec values) ─── */
+    /* Soft Ivory #F8F8FF = HSL 240 100% 99% — main background */
+    --ql-ivory: 240 100% 99%;
+    /* Cream/Beige #F3E5DC = HSL 23 49% 91% — secondary sections */
+    --ql-cream: 23 49% 91%;
+    /* Deep Burgundy #800020 = HSL 345 100% 25% — primary buttons & accents */
+    --ql-burgundy: 345 100% 25%;
+    /* Deep Burgundy Dark #4A0E19 = HSL 349 68% 17% — deeper accent */
+    --ql-burgundy-dark: 349 68% 17%;
+    /* Gold Foil #D4AF37 = HSL 46 65% 52% — subtle highlights */
+    --ql-gold: 46 65% 52%;
+
     /* Legacy token aliases */
     --maroon: var(--burgundy);
     --maroon-light: var(--burgundy-light);
